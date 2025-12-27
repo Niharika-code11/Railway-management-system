@@ -20,5 +20,27 @@
         "password": "",
         "securityquestion": "Choose a security question",
         "securityanswer": ""
+    },
+    {
+        "password": "1104",
+        "securityanswer": "dog",
+        "securityquestion": "What is your pet name?",
+        "username": "Niharika",
+        "DOB": "2004-12-11",
+        "country": "India",
+        "email": "sumbuniharika@gmail.com",
+        "fname": "Sumbu",
+        "lname": "Niharika",
+        "martialstatus": "unmarried",
+        "mname": "",
+        "mobileno": "7981773627",
+        "occupation": "student",
+        "sex": "Female",
+        "fno": "4-101-1",
+        "lane": " Venkataramana Colony,near Saibaba temple",
+        "area": "",
+        "state": "Andhra Pradesh",
+        "pincode": "518001",
+        "city": "Kurnool"
     }
 ]
